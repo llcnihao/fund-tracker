@@ -1,17 +1,17 @@
 {
-  "updateTime": "2026-12-04 13:40:44",
+  "updateTime": "2026-12-07 09:22:56",
   "funds": [
     {
       "id": "1",
       "name": "华宝纳斯达克精选",
       "code": "017436",
-      "returnRate": 1.31,
+      "returnRate": -4.59,
       "estimatedRate": 0.0,
       "estimatedValue": 0.0,
-      "nav": 2.0294,
-      "navDate": "2026-12-03",
+      "nav": 1.9362,
+      "navDate": "2026-12-04",
       "limit": "",
-      "lastUpdated": "2026-12-04 13:38:35",
+      "lastUpdated": "2026-12-07 09:21:36",
       "holdings": [
         {
           "code": "META",
@@ -95,7 +95,7 @@
       "nav": 2.9585,
       "navDate": "2026-12-03",
       "limit": "",
-      "lastUpdated": "2026-12-04 13:38:42",
+      "lastUpdated": "2026-12-07 09:21:43",
       "holdings": [
         {
           "code": "AMD",
@@ -165,7 +165,7 @@
       "nav": 0.7757,
       "navDate": "2026-12-03",
       "limit": "",
-      "lastUpdated": "2026-12-04 13:38:51",
+      "lastUpdated": "2026-12-07 09:21:48",
       "holdings": [
         {
           "code": "AMD",
@@ -243,13 +243,13 @@
       "id": "4",
       "name": "嘉实全球产业升级",
       "code": "017730",
-      "returnRate": 0.23,
+      "returnRate": -3.64,
       "estimatedRate": 0.0,
       "estimatedValue": 0.0,
-      "nav": 3.1496,
-      "navDate": "2026-12-03",
+      "nav": 3.0351,
+      "navDate": "2026-12-04",
       "limit": "",
-      "lastUpdated": "2026-12-04 13:39:00",
+      "lastUpdated": "2026-12-07 09:21:53",
       "holdings": [
         {
           "code": "AMD",
@@ -327,13 +327,13 @@
       "id": "5",
       "name": "嘉实美国成长",
       "code": "000043",
-      "returnRate": 0.07,
+      "returnRate": -2.65,
       "estimatedRate": 0.0,
       "estimatedValue": 0.0,
-      "nav": 5.698,
-      "navDate": "2026-12-03",
+      "nav": 5.547,
+      "navDate": "2026-12-04",
       "limit": "",
-      "lastUpdated": "2026-12-04 13:39:05",
+      "lastUpdated": "2026-12-07 09:21:58",
       "holdings": [
         {
           "code": "NVDA",
@@ -411,13 +411,13 @@
       "id": "6",
       "name": "易方达标普信息科技",
       "code": "012868",
-      "returnRate": 0.94,
+      "returnRate": -3.6,
       "estimatedRate": 0.0,
       "estimatedValue": 0.0,
-      "nav": 5.912,
-      "navDate": "2026-12-03",
+      "nav": 5.6991,
+      "navDate": "2026-12-04",
       "limit": "",
-      "lastUpdated": "2026-12-04 13:39:11",
+      "lastUpdated": "2026-12-07 09:22:03",
       "holdings": [
         {
           "code": "NVDA",
@@ -495,13 +495,13 @@
       "id": "7",
       "name": "易方达全球成长精选",
       "code": "012920",
-      "returnRate": 1.15,
+      "returnRate": -1.82,
       "estimatedRate": 0.0,
       "estimatedValue": 0.0,
-      "nav": 3.162,
-      "navDate": "2026-12-03",
+      "nav": 3.1046,
+      "navDate": "2026-12-04",
       "limit": "",
-      "lastUpdated": "2026-12-04 13:39:23",
+      "lastUpdated": "2026-12-07 09:22:09",
       "holdings": [
         {
           "code": "TSM",
@@ -585,7 +585,7 @@
       "nav": 5.7306,
       "navDate": "2026-12-03",
       "limit": "",
-      "lastUpdated": "2026-12-04 13:39:28",
+      "lastUpdated": "2026-12-07 09:22:13",
       "holdings": [
         {
           "code": "MU",
@@ -669,7 +669,7 @@
       "nav": 1.843,
       "navDate": "2026-12-03",
       "limit": "",
-      "lastUpdated": "2026-12-04 13:39:33",
+      "lastUpdated": "2026-12-07 09:22:17",
       "holdings": [
         {
           "code": "TSM",
@@ -739,7 +739,7 @@
       "nav": 4.6274,
       "navDate": "2026-12-03",
       "limit": "",
-      "lastUpdated": "2026-12-04 13:39:38",
+      "lastUpdated": "2026-12-07 09:22:21",
       "holdings": [
         {
           "code": "NVDA",
@@ -817,13 +817,13 @@
       "id": "11",
       "name": "华夏全球科技先锋",
       "code": "024239",
-      "returnRate": 0.58,
+      "returnRate": -3.81,
       "estimatedRate": 0.0,
       "estimatedValue": 0.0,
-      "nav": 1.8007,
-      "navDate": "2026-12-03",
+      "nav": 1.7321,
+      "navDate": "2026-12-04",
       "limit": "",
-      "lastUpdated": "2026-12-04 13:39:54",
+      "lastUpdated": "2026-12-07 09:22:27",
       "holdings": [
         {
           "code": "INTC",
@@ -907,7 +907,7 @@
       "nav": 2.054,
       "navDate": "2026-12-03",
       "limit": "",
-      "lastUpdated": "2026-12-04 13:40:00",
+      "lastUpdated": "2026-12-07 09:22:32",
       "holdings": [
         {
           "code": "INTC",
@@ -991,7 +991,7 @@
       "nav": 0.0,
       "navDate": "",
       "limit": "",
-      "lastUpdated": "2026-12-04 13:40:07"
+      "lastUpdated": "2026-12-07 09:22:39"
     },
     {
       "id": "14",
@@ -1003,7 +1003,7 @@
       "nav": 7.533,
       "navDate": "2026-12-03",
       "limit": "",
-      "lastUpdated": "2026-12-04 13:40:14",
+      "lastUpdated": "2026-12-07 09:22:46",
       "holdings": [
         {
           "code": "AAPL",
@@ -1087,7 +1087,7 @@
       "nav": 0.9294,
       "navDate": "2026-12-03",
       "limit": "",
-      "lastUpdated": "2026-12-04 13:40:22",
+      "lastUpdated": "2026-12-07 09:22:51",
       "holdings": [
         {
           "code": "03223",
