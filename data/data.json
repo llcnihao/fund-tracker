@@ -1,5 +1,5 @@
 {
-  "updateTime": "2026-12-21 16:35:02",
+  "updateTime": "2026-12-22 07:17:02",
   "funds": [
     {
       "id": "1",
@@ -11,7 +11,7 @@
       "nav": 2.0515,
       "navDate": "2026-12-18",
       "limit": "",
-      "lastUpdated": "2026-12-21 16:32:16",
+      "lastUpdated": "2026-12-22 07:15:13",
       "holdings": [
         {
           "code": "META",
@@ -95,7 +95,65 @@
       "nav": 2.9847,
       "navDate": "2026-12-18",
       "limit": "",
-      "lastUpdated": "2026-12-21 16:32:21"
+      "lastUpdated": "2026-12-22 07:15:20",
+      "holdings": [
+        {
+          "code": "AMD",
+          "fullCode": "105.AMD",
+          "name": "超威半导体",
+          "weight": 5.95,
+          "market": "NASDAQ"
+        },
+        {
+          "code": "MU",
+          "fullCode": "105.MU",
+          "name": "美光科技",
+          "weight": 5.55,
+          "market": "NASDAQ"
+        },
+        {
+          "code": "GOOG",
+          "fullCode": "105.GOOG",
+          "name": "谷歌-C",
+          "weight": 5.35,
+          "market": "NASDAQ"
+        },
+        {
+          "code": "INTC",
+          "fullCode": "105.INTC",
+          "name": "英特尔",
+          "weight": 4.88,
+          "market": "NASDAQ"
+        },
+        {
+          "code": "TSM",
+          "fullCode": "106.TSM",
+          "name": "台积电",
+          "weight": 4.85,
+          "market": "NYSE"
+        },
+        {
+          "code": "NVDA",
+          "fullCode": "105.NVDA",
+          "name": "英伟达",
+          "weight": 4.56,
+          "market": "NASDAQ"
+        },
+        {
+          "code": "MSFT",
+          "fullCode": "105.MSFT",
+          "name": "微软",
+          "weight": 4.01,
+          "market": "NASDAQ"
+        },
+        {
+          "code": "AAPL",
+          "fullCode": "105.AAPL",
+          "name": "苹果",
+          "weight": 3.84,
+          "market": "NASDAQ"
+        }
+      ]
     },
     {
       "id": "3",
@@ -107,79 +165,7 @@
       "nav": 0.7811,
       "navDate": "2026-12-18",
       "limit": "",
-      "lastUpdated": "2026-12-21 16:32:44",
-      "holdings": [
-        {
-          "code": "AMD",
-          "fullCode": "105.AMD",
-          "name": "超威半导体",
-          "weight": 5.44,
-          "market": "NASDAQ"
-        },
-        {
-          "code": "ASML",
-          "fullCode": "105.ASML",
-          "name": "阿斯麦",
-          "weight": 4.19,
-          "market": "NASDAQ"
-        },
-        {
-          "code": "AMZN",
-          "fullCode": "105.AMZN",
-          "name": "亚马逊",
-          "weight": 3.97,
-          "market": "NASDAQ"
-        },
-        {
-          "code": "GOOG",
-          "fullCode": "105.GOOG",
-          "name": "谷歌-C",
-          "weight": 3.73,
-          "market": "NASDAQ"
-        },
-        {
-          "code": "NVDA",
-          "fullCode": "105.NVDA",
-          "name": "英伟达",
-          "weight": 3.72,
-          "market": "NASDAQ"
-        },
-        {
-          "code": "LRCX",
-          "fullCode": "105.LRCX",
-          "name": "拉姆研究",
-          "weight": 3.5,
-          "market": "NASDAQ"
-        },
-        {
-          "code": "AAPL",
-          "fullCode": "105.AAPL",
-          "name": "苹果",
-          "weight": 3.4,
-          "market": "NASDAQ"
-        },
-        {
-          "code": "AMAT",
-          "fullCode": "105.AMAT",
-          "name": "应用材料",
-          "weight": 3.09,
-          "market": "NASDAQ"
-        },
-        {
-          "code": "MU",
-          "fullCode": "105.MU",
-          "name": "美光科技",
-          "weight": 3.03,
-          "market": "NASDAQ"
-        },
-        {
-          "code": "MSFT",
-          "fullCode": "105.MSFT",
-          "name": "微软",
-          "weight": 2.98,
-          "market": "NASDAQ"
-        }
-      ]
+      "lastUpdated": "2026-12-22 07:15:26"
     },
     {
       "id": "4",
@@ -191,7 +177,7 @@
       "nav": 3.1076,
       "navDate": "2026-12-18",
       "limit": "",
-      "lastUpdated": "2026-12-21 16:32:48",
+      "lastUpdated": "2026-12-22 07:15:40",
       "holdings": [
         {
           "code": "AMD",
@@ -275,7 +261,7 @@
       "nav": 5.68,
       "navDate": "2026-12-18",
       "limit": "",
-      "lastUpdated": "2026-12-21 16:32:54"
+      "lastUpdated": "2026-12-22 07:15:45"
     },
     {
       "id": "6",
@@ -287,7 +273,7 @@
       "nav": 5.9117,
       "navDate": "2026-12-18",
       "limit": "",
-      "lastUpdated": "2026-12-21 16:33:08",
+      "lastUpdated": "2026-12-22 07:16:00",
       "holdings": [
         {
           "code": "NVDA",
@@ -371,7 +357,7 @@
       "nav": 3.1631,
       "navDate": "2026-12-18",
       "limit": "",
-      "lastUpdated": "2026-12-21 16:33:23",
+      "lastUpdated": "2026-12-22 07:16:04",
       "holdings": [
         {
           "code": "TSM",
@@ -455,7 +441,7 @@
       "nav": 5.7582,
       "navDate": "2026-12-18",
       "limit": "",
-      "lastUpdated": "2026-12-21 16:33:39",
+      "lastUpdated": "2026-12-22 07:16:09",
       "holdings": [
         {
           "code": "MU",
@@ -539,7 +525,7 @@
       "nav": 1.797,
       "navDate": "2026-12-18",
       "limit": "",
-      "lastUpdated": "2026-12-21 16:33:53",
+      "lastUpdated": "2026-12-22 07:16:25",
       "holdings": [
         {
           "code": "TSM",
@@ -609,7 +595,79 @@
       "nav": 4.6969,
       "navDate": "2026-12-18",
       "limit": "",
-      "lastUpdated": "2026-12-21 16:33:57"
+      "lastUpdated": "2026-12-22 07:16:33",
+      "holdings": [
+        {
+          "code": "NVDA",
+          "fullCode": "105.NVDA",
+          "name": "英伟达",
+          "weight": 8.41,
+          "market": "NASDAQ"
+        },
+        {
+          "code": "GOOGL",
+          "fullCode": "105.GOOGL",
+          "name": "谷歌-A",
+          "weight": 6.25,
+          "market": "NASDAQ"
+        },
+        {
+          "code": "MSFT",
+          "fullCode": "105.MSFT",
+          "name": "微软",
+          "weight": 5.9,
+          "market": "NASDAQ"
+        },
+        {
+          "code": "AAPL",
+          "fullCode": "105.AAPL",
+          "name": "苹果",
+          "weight": 5.29,
+          "market": "NASDAQ"
+        },
+        {
+          "code": "MU",
+          "fullCode": "105.MU",
+          "name": "美光科技",
+          "weight": 5.08,
+          "market": "NASDAQ"
+        },
+        {
+          "code": "AMZN",
+          "fullCode": "105.AMZN",
+          "name": "亚马逊",
+          "weight": 4.46,
+          "market": "NASDAQ"
+        },
+        {
+          "code": "AMD",
+          "fullCode": "105.AMD",
+          "name": "超威半导体",
+          "weight": 4.16,
+          "market": "NASDAQ"
+        },
+        {
+          "code": "META",
+          "fullCode": "105.META",
+          "name": "Meta Platforms Inc-A",
+          "weight": 3.28,
+          "market": "NASDAQ"
+        },
+        {
+          "code": "TSM",
+          "fullCode": "106.TSM",
+          "name": "台积电",
+          "weight": 3.28,
+          "market": "NYSE"
+        },
+        {
+          "code": "INTC",
+          "fullCode": "105.INTC",
+          "name": "英特尔",
+          "weight": 2.55,
+          "market": "NASDAQ"
+        }
+      ]
     },
     {
       "id": "11",
@@ -621,7 +679,7 @@
       "nav": 1.7528,
       "navDate": "2026-12-18",
       "limit": "",
-      "lastUpdated": "2026-12-21 16:34:20",
+      "lastUpdated": "2026-12-22 07:16:38",
       "holdings": [
         {
           "code": "INTC",
@@ -705,7 +763,7 @@
       "nav": 2.098,
       "navDate": "2026-12-18",
       "limit": "",
-      "lastUpdated": "2026-12-21 16:34:35",
+      "lastUpdated": "2026-12-22 07:16:44",
       "holdings": [
         {
           "code": "INTC",
@@ -789,7 +847,7 @@
       "nav": 0.0,
       "navDate": "",
       "limit": "",
-      "lastUpdated": "2026-12-21 16:34:39"
+      "lastUpdated": "2026-12-22 07:16:48"
     },
     {
       "id": "14",
@@ -801,7 +859,7 @@
       "nav": 7.5908,
       "navDate": "2026-12-18",
       "limit": "",
-      "lastUpdated": "2026-12-21 16:34:45",
+      "lastUpdated": "2026-12-22 07:16:53",
       "holdings": [
         {
           "code": "AAPL",
@@ -885,7 +943,7 @@
       "nav": 0.9167,
       "navDate": "2026-12-18",
       "limit": "",
-      "lastUpdated": "2026-12-21 16:34:59",
+      "lastUpdated": "2026-12-22 07:16:57",
       "holdings": [
         {
           "code": "03223",
